@@ -220,6 +220,7 @@
     - SurgeryStatic
     # ADT-tweak-Start
     - ADTScienceExplosives
+    - ADTAdvancedMaterialsStatic
     # ADT-tweak-End
     dynamicPacks:
     - AdvancedTools
@@ -248,6 +249,8 @@
     #- ADTMegaCellPack
     - ADTBeltManipulatorPack
     #ADT-tweak-end
+    # - XenobioPack #ADT Tweak - закомментировано пока не готовы зоны
+    # - XenobagHoldingPack #ADT Tweak - закомментировано пока не готовы зоны
     - ADTBluespaceCrystalTech #ADT Tweak
   - type: EmagLatheRecipes
     emagDynamicPacks:
@@ -330,6 +333,7 @@
     - ADTChemDisp
     - ADTAdvancedMedical
     - ADTCryoPodMachineCircuitboard
+    - BluespaceArtilleryBoards
     # ADT-tweak-end
   - type: EmagLatheRecipes
     emagDynamicPacks:

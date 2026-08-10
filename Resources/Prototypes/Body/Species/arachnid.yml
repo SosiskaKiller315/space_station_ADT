@@ -139,6 +139,7 @@
   - type: TypingIndicator
     proto: spider
   # ADT-Tweak start
+  - type: IgnoreSpiderWeb
   - type: LanguageSpeaker
     languages:
       GalacticCommon: Speak
@@ -150,6 +151,7 @@
     shortscale: 0.98
   - type: NightVision
     innate: true
+    effectPrototype: ADTEffectNightVisionMedium
   # ADT-Tweak end
   - type: CreamPied
     sprite:

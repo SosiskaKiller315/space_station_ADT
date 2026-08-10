@@ -20,6 +20,7 @@
   - AnomalyLocator
   - AnomalyLocatorWide
   - HoloprojectorField
+  # - SlimeScannerXenobio # ADT-Tweak - закомментировано пока не готовы зоны
   - SignallerAdvanced
   # - DeviceQuantumSpinInverter #ADT_Tweak - временно удалено до решения всех багов предмета
   - DeviceDesynchronizer
@@ -103,6 +104,12 @@
   - APECircuitboard
   - ArtifactAnalyzerMachineCircuitboard
   - ArtifactCrusherMachineCircuitboard
+  # ADT-Tweak-Start - закомментировано пока не готовы зоны
+  # - XenobiologyBountyComputerCircuitboard # ADT-Tweak
+  # - ADTXenobiologyControlComputerCircuitboard # ADT-Tweak
+  # - SlimeGrinderMachineCircuitboard # ADT-Tweak
+  # - ADTXenobiologyMonkeyRecyclerMachineCircuitboard # ADT-Tweak
+  # ADT-Tweak-End
 
 - type: latheRecipePack
   id: CameraBoards
